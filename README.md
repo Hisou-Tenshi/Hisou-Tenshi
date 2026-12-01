@@ -151,4 +151,4 @@
 
 </div>
 
-<p align="center"><sub>Copyright © 2026 緋想天子 (Hisou-Tenshi) · 最后更新 2026-11</sub></p>
+<p align="center"><sub>Copyright © 2026 緋想天子 (Hisou-Tenshi) · 最后更新 2026-12</sub></p>
