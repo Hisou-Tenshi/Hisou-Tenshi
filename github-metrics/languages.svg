@@ -38,14 +38,14 @@ footer {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="321.98100635860214" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="321.98100635860214" y="0" width="109.02767990586732" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="431.0086862644695" y="0" width="15.01478450402314" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="446.0234707684926" y="0" width="10.21728731306157" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="456.2407580815542" y="0" width="2.412447619797125" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="458.6532057013513" y="0" width="0.9448020914985548" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="459.59800779284984" y="0" width="0.23307478507952498" height="8" fill="#e16737"/>
-                    <rect mask="url(#languages-bar)" x="459.83108257792935" y="0" width="0.1689174220706349" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="322.98709329320565" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="322.98709329320565" y="0" width="108.22160791373949" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="431.20870120694514" y="0" width="14.90377602189294" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="446.11247722883803" y="0" width="10.156073974836156" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="456.26855120367424" y="0" width="2.3946117228902772" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="458.6631629265645" y="0" width="0.937816906592132" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="459.60097983315666" y="0" width="0.23135159830268062" height="8" fill="#e16737"/>
+                    <rect mask="url(#languages-bar)" x="459.83233143145935" y="0" width="0.1676685685406769" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -57,8 +57,8 @@ footer {
                                 HTML
                             </div>
                             <small>
-                                <div>20.1 MB</div>
-                                <div>70%</div>
+                                <div>20.4 MB</div>
+                                <div>70.21%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -70,7 +70,7 @@ footer {
                             </div>
                             <small>
                                 <div>941 kB</div>
-                                <div>3.26%</div>
+                                <div>3.24%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -108,7 +108,7 @@ footer {
                             </div>
                             <small>
                                 <div>6.84 MB</div>
-                                <div>23.7%</div>
+                                <div>23.53%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -119,8 +119,8 @@ footer {
                                 JavaScript
                             </div>
                             <small>
-                                <div>640 kB</div>
-                                <div>2.22%</div>
+                                <div>641 kB</div>
+                                <div>2.21%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -132,7 +132,7 @@ footer {
                             </div>
                             <small>
                                 <div>59.2 kB</div>
-                                <div>0.21%</div>
+                                <div>0.2%</div>
                             </small>
                         </div>
                         <div class="field language details">
