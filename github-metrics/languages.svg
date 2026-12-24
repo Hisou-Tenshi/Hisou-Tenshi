@@ -38,14 +38,14 @@ footer {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="316.8931791093948" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="316.8931791093948" y="0" width="113.50222866371267" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="430.3954077731074" y="0" width="14.622064402104938" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="445.01747217521233" y="0" width="11.268139396836379" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="456.2856115720487" y="0" width="2.394977375067583" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="458.68058894711635" y="0" width="0.9200902633956326" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="459.60067921051194" y="0" width="0.2269785834772664" height="8" fill="#e16737"/>
-                    <rect mask="url(#languages-bar)" x="459.82765779398926" y="0" width="0.1723422060107578" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="307.5533944642825" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="307.5533944642825" y="0" width="117.0036744624211" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="424.5570689267036" y="0" width="13.913023945815823" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="438.47009287251944" y="0" width="13.418281768850356" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="451.8883746413698" y="0" width="6.900836731958566" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="458.7892113733284" y="0" width="0.8443424996296043" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="459.633553872958" y="0" width="0.20829224279398192" height="8" fill="#e16737"/>
+                    <rect mask="url(#languages-bar)" x="459.84184611575193" y="0" width="0.15815388424802038" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -57,20 +57,20 @@ footer {
                                 HTML
                             </div>
                             <small>
-                                <div>20.4 MB</div>
-                                <div>68.89%</div>
+                                <div>21.5 MB</div>
+                                <div>66.86%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3D6117" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                TeX
+                                JavaScript
                             </div>
                             <small>
-                                <div>941 kB</div>
-                                <div>3.18%</div>
+                                <div>976 kB</div>
+                                <div>3.02%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -81,8 +81,8 @@ footer {
                                 CSS
                             </div>
                             <small>
-                                <div>154 kB</div>
-                                <div>0.52%</div>
+                                <div>484 kB</div>
+                                <div>1.5%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -107,20 +107,20 @@ footer {
                                 Python
                             </div>
                             <small>
-                                <div>7.31 MB</div>
-                                <div>24.67%</div>
+                                <div>8.21 MB</div>
+                                <div>25.44%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3D6117" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                JavaScript
+                                TeX
                             </div>
                             <small>
-                                <div>725 kB</div>
-                                <div>2.45%</div>
+                                <div>941 kB</div>
+                                <div>2.92%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -132,7 +132,7 @@ footer {
                             </div>
                             <small>
                                 <div>59.2 kB</div>
-                                <div>0.2%</div>
+                                <div>0.18%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -144,7 +144,7 @@ footer {
                             </div>
                             <small>
                                 <div>11.1 kB</div>
-                                <div>0.04%</div>
+                                <div>0.03%</div>
                             </small>
                         </div>
                     </section>
