@@ -38,14 +38,14 @@ footer {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="332.0198624031312" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="332.0198624031312" y="0" width="88.90584176882547" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="420.9257041719566" y="0" width="15.019375933365984" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="435.94508010532263" y="0" width="13.881946990661875" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="449.8270270959845" y="0" width="8.914374301703374" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="458.74140139768787" y="0" width="0.8735185341711114" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="459.61491993185894" y="0" width="0.21548972684003093" height="8" fill="#e16737"/>
-                    <rect mask="url(#languages-bar)" x="459.83040965869895" y="0" width="0.1695903413009946" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="332.3713527222354" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="332.3713527222354" y="0" width="88.95378788791817" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="421.32514061015354" y="0" width="14.756181745612162" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="436.0813223557657" y="0" width="13.95619860548963" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="450.0375209612553" y="0" width="8.570513118383214" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="458.60803407963857" y="0" width="0.9434725560057609" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="459.5515066356443" y="0" width="0.23185102828818044" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="459.78335766393246" y="0" width="0.2166423360674993" height="8" fill="#e16737"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -57,8 +57,8 @@ footer {
                                 HTML
                             </div>
                             <small>
-                                <div>22.5 MB</div>
-                                <div>72.18%</div>
+                                <div>22.4 MB</div>
+                                <div>72.25%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -69,8 +69,8 @@ footer {
                                 JavaScript
                             </div>
                             <small>
-                                <div>1.02 MB</div>
-                                <div>3.27%</div>
+                                <div>995 kB</div>
+                                <div>3.21%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -81,19 +81,19 @@ footer {
                                 CSS
                             </div>
                             <small>
-                                <div>604 kB</div>
-                                <div>1.94%</div>
+                                <div>578 kB</div>
+                                <div>1.86%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#e16737" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#89e051" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                MATLAB
+                                Shell
                             </div>
                             <small>
-                                <div>14.6 kB</div>
+                                <div>15.6 kB</div>
                                 <div>0.05%</div>
                             </small>
                         </div>
@@ -107,8 +107,8 @@ footer {
                                 Python
                             </div>
                             <small>
-                                <div>6.03 MB</div>
-                                <div>19.33%</div>
+                                <div>6 MB</div>
+                                <div>19.34%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -120,7 +120,7 @@ footer {
                             </div>
                             <small>
                                 <div>941 kB</div>
-                                <div>3.02%</div>
+                                <div>3.03%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -131,20 +131,20 @@ footer {
                                 C
                             </div>
                             <small>
-                                <div>59.2 kB</div>
-                                <div>0.19%</div>
+                                <div>63.6 kB</div>
+                                <div>0.21%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#89e051" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#e16737" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Shell
+                                MATLAB
                             </div>
                             <small>
-                                <div>11.5 kB</div>
-                                <div>0.04%</div>
+                                <div>14.6 kB</div>
+                                <div>0.05%</div>
                             </small>
                         </div>
                     </section>
